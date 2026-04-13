@@ -5,7 +5,7 @@
 #    pip-compile --no-annotate .riot/requirements/b866d20.in
 #
 aiobotocore==2.3.4
-aiohttp==3.8.4
+aiohttp==3.13.4
 aioitertools==0.11.0
 aiosignal==1.2.0
 async-generator==1.10
@@ -17,7 +17,7 @@ charset-normalizer==3.0.1
 coverage[toml]==6.2
 frozenlist==1.2.0
 hypothesis==6.31.6
-idna==3.4
+idna==3.7
 idna-ssl==1.1.0
 importlib-metadata==4.8.3
 iniconfig==1.1.1
@@ -29,7 +29,7 @@ packaging==21.3
 pluggy==1.0.0
 py==1.11.0
 pyparsing==3.0.9
-pytest==7.0.1
+pytest==9.0.3
 pytest-asyncio==0.16.0
 pytest-cov==4.0.0
 pytest-mock==3.6.1
@@ -38,7 +38,7 @@ six==1.16.0
 sortedcontainers==2.4.0
 tomli==1.2.3
 typing-extensions==4.1.1
-urllib3==1.26.15
+urllib3==2.6.3
 wrapt==1.15.0
 yarl==1.7.2
-zipp==3.6.0
+zipp==3.19.1
