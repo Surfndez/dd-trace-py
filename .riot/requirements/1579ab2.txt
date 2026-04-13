@@ -5,7 +5,7 @@
 #    pip-compile --no-annotate .riot/requirements/1579ab2.in
 #
 attrs==22.1.0
-certifi==2021.10.8
+certifi==2024.7.4
 coverage==5.5
 elasticsearch==7.10.1
 hypothesis==5.33.2
@@ -20,9 +20,9 @@ py==1.11.0
 pyparsing==2.4.7
 pytest-cov==2.12.1
 pytest-mock==3.5.1
-pytest==6.1.2
+pytest==9.0.3
 six==1.16.0
 sortedcontainers==2.4.0
 toml==0.10.2
-urllib3==1.26.9
-zipp==1.2.0
+urllib3==2.6.3
+zipp==3.19.1

@@ -29,7 +29,7 @@ py==1.11.0
 pyparsing==2.4.7
 pytest-cov==2.12.1
 pytest-mock==2.0.0
-pytest==4.6.11
+pytest==9.0.3
 pytz==2022.7.1
 scandir==1.10.0
 selectors2==2.0.2
@@ -40,7 +40,7 @@ toml==0.10.2
 typing==3.10.0.0
 wcwidth==0.2.6
 zc.lockfile==2.0
-zipp==1.2.0
+zipp==3.19.1
 
 # The following packages are considered to be unsafe in a requirements file:
 # setuptools

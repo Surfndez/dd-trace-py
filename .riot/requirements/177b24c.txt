@@ -24,13 +24,13 @@ pluggy==0.13.1
 py==1.11.0
 pytest-cov==2.5.0
 pytest-mock==2.0.0
-pytest==4.5.0
+pytest==9.0.3
 scandir==1.10.0
 six==1.16.0
 sortedcontainers==2.4.0
 typing==3.10.0.0
 wcwidth==0.2.6
-zipp==1.2.0
+zipp==3.19.1
 
 # The following packages are considered to be unsafe in a requirements file:
 # setuptools

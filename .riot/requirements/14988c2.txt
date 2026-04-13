@@ -17,7 +17,7 @@ more-itertools==8.10.0
 opentracing==2.4.0
 pluggy==1.0.0
 py==1.11.0
-pytest==3.10.1
+pytest==9.0.3
 pytest-cov==2.9.0
 pytest-mock==3.2.0
 pytz==2022.7.1

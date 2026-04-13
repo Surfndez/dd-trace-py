@@ -16,7 +16,7 @@ opentracing==2.4.0
 packaging==23.0
 pluggy==1.0.0
 py==1.11.0
-pytest==6.2.5
+pytest==9.0.3
 pytest-cov==4.0.0
 pytest-mock==3.10.0
 sortedcontainers==2.4.0
